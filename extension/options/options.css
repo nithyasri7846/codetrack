@@ -1,0 +1,96 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 550px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    background: #166534;
+    color: white;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+header p {
+    color: #8b949e;
+    font-size: 13px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid #30363d;
+    background: #161b22;
+    color: white;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: 1px solid #238636;
+}
+
+button {
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 7px;
+    background: #238636;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+#testButton {
+    background: #30363d;
+}
+
+#tokenStatus {
+    color: #8b949e;
+    font-size: 12px;
+}
+
+#message {
+    font-size: 13px;
+    color: #3fb950;
+}

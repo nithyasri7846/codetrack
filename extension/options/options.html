@@ -3,10 +3,92 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>CodeTrack Settings</title>
+
+    <link rel="stylesheet" href="options.css">
 </head>
+
 <body>
-    <h1>CodeTrack Settings</h1>
-    <p>GitHub integration will be configured here.</p>
+
+    <main class="container">
+
+        <header>
+            <div class="logo">CT</div>
+
+            <div>
+                <h1>CodeTrack Settings</h1>
+                <p>Connect your GitHub repository</p>
+            </div>
+        </header>
+
+        <form id="githubForm">
+
+            <label for="owner">GitHub Username</label>
+            <input
+                type="text"
+                id="owner"
+                value="nithyasri7846"
+                required
+            >
+
+            <label for="repo">Repository Name</label>
+            <input
+                type="text"
+                id="repo"
+                value="PYTHON_PRACITCE"
+                required
+            >
+
+            <label for="branch">Branch</label>
+            <input
+                type="text"
+                id="branch"
+                value="main"
+                required
+            >
+
+            <label for="folder">Target Folder</label>
+            <input
+                type="text"
+                id="folder"
+                value="LEETCODE"
+                required
+            >
+
+            <label for="token">GitHub Personal Access Token</label>
+
+            <input
+                type="password"
+                id="token"
+                placeholder="Enter your GitHub token"
+                autocomplete="off"
+            >
+
+            <p id="tokenStatus">
+                No token configured.
+            </p>
+
+            <button type="submit" id="saveButton">
+                Save Configuration
+            </button>
+
+            <button type="button" id="testButton">
+                Test GitHub Connection
+            </button>
+
+            <button type="button" id="uploadTestButton">
+    Upload Test Python File
+</button>
+
+            <p id="message" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <script src="options.js"></script>
+
 </body>
 </html>
