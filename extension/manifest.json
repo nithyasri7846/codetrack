@@ -1,0 +1,35 @@
+
+{
+  "manifest_version": 3,
+  "name": "CodeTrack",
+  "version": "0.1.0",
+  "description": "Automatically synchronize accepted LeetCode solutions with GitHub.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://api.github.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://leetcode.com/problems/*"
+      ],
+      "js": [
+        "content/leetcode.js"
+      ],
+      "css": [
+        "content/leetcode.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "options/options.html"
+}

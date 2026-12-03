@@ -1,0 +1,18 @@
+
+#codetrack-test-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999999;
+    padding: 12px 18px;
+    background: #166534;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#codetrack-test-button:hover {
+    background: #15803d;
+}

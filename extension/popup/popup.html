@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeTrack</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <div class="logo">CT</div>
+            <div>
+                <h2>CodeTrack</h2>
+                <p>LeetCode to GitHub</p>
+            </div>
+        </header>
+
+        <div class="status">
+            <span class="dot"></span>
+            <span>Extension is active</span>
+        </div>
+
+        <div class="stats">
+            <p>Total synced problems</p>
+            <h1 id="totalSynced">0</h1>
+        </div>
+
+        <button id="testButton">
+            Test Connection
+        </button>
+
+        <p id="message">Ready to get started.</p>
+
+        <button id="settingsButton" class="secondary">
+            Settings
+        </button>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
